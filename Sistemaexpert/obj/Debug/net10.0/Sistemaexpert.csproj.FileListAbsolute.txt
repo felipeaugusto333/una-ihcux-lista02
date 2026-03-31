@@ -1,0 +1,14 @@
+C:\Users\Felipe\Labdotnet\Sistemaexpert\bin\Debug\net10.0\Sistemaexpert.exe
+C:\Users\Felipe\Labdotnet\Sistemaexpert\bin\Debug\net10.0\Sistemaexpert.deps.json
+C:\Users\Felipe\Labdotnet\Sistemaexpert\bin\Debug\net10.0\Sistemaexpert.runtimeconfig.json
+C:\Users\Felipe\Labdotnet\Sistemaexpert\bin\Debug\net10.0\Sistemaexpert.dll
+C:\Users\Felipe\Labdotnet\Sistemaexpert\bin\Debug\net10.0\Sistemaexpert.pdb
+C:\Users\Felipe\Labdotnet\Sistemaexpert\obj\Debug\net10.0\Sistemaexpert.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Felipe\Labdotnet\Sistemaexpert\obj\Debug\net10.0\Sistemaexpert.AssemblyInfoInputs.cache
+C:\Users\Felipe\Labdotnet\Sistemaexpert\obj\Debug\net10.0\Sistemaexpert.AssemblyInfo.cs
+C:\Users\Felipe\Labdotnet\Sistemaexpert\obj\Debug\net10.0\Sistemaexpert.csproj.CoreCompileInputs.cache
+C:\Users\Felipe\Labdotnet\Sistemaexpert\obj\Debug\net10.0\Sistemaexpert.dll
+C:\Users\Felipe\Labdotnet\Sistemaexpert\obj\Debug\net10.0\refint\Sistemaexpert.dll
+C:\Users\Felipe\Labdotnet\Sistemaexpert\obj\Debug\net10.0\Sistemaexpert.pdb
+C:\Users\Felipe\Labdotnet\Sistemaexpert\obj\Debug\net10.0\Sistemaexpert.genruntimeconfig.cache
+C:\Users\Felipe\Labdotnet\Sistemaexpert\obj\Debug\net10.0\ref\Sistemaexpert.dll
