@@ -14,3 +14,5 @@ Arquivos que o .NET criou para mim:
 
 ## 📸 Evidência de Execução
 ![Print do terminal rodando o projeto](./minha-evidencia.png)
+
+<img width="976" height="509" alt="image" src="https://github.com/user-attachments/assets/7c8dea9c-a040-43c1-8b36-f9781b7f5116" />
